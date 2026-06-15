@@ -1,0 +1,12 @@
+{
+  "name": "Toongod Repo",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "name": "Toongod",
+      "author": "you",
+      "baseUrl": "https://toongod.com",
+      "sourceFile": "dist/Toongod.js"
+    }
+  ]
+}
